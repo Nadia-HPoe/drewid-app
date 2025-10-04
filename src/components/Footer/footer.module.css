@@ -1,0 +1,19 @@
+.footer{
+  background-color: var(--main);
+  height: 66px;
+  font-family: var(--font-play);
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+}
+.container{
+  display: flex;
+}
+.text{
+  padding-top: 45px;
+  font-size: 10px;
+}
+
+.link{
+  color: var(--text-color);
+}

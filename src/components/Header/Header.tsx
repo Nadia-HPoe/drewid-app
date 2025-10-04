@@ -1,6 +1,7 @@
 import ThemeToggle from '../ThemeToggle/ThemeToggle';
 import styles from './header.module.css';
 import Image from 'next/image';
+
 const Header: React.FC = () => {
 
   return (
