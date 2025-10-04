@@ -17,3 +17,6 @@
 .link{
   color: var(--text-color);
 }
+.link:hover{
+  color: var(--main);
+}
